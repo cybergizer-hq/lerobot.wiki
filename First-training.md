@@ -5,6 +5,7 @@
 3. Run it!
 
 ## 1. Record a dataset
+```bash
 lerobot-record  \
     --robot.type=so101_follower \
     --robot.port=/dev/tty.usbmodemABCDEF \
@@ -20,12 +21,15 @@ lerobot-record  \
     --dataset.push_to_hub=true \
     --dataset.episode_time_s=30 \
     --dataset.reset_time_s=20
+```
 
 ### TIP
 640x480:30FPS is enough
 
 ### Manual dataset upload (normally happens automatically)
+```bash
 hf upload HF_USERNAME/my_first_dataset ~/.cache/huggingface/lerobot/HF_USERNAME/my_first_dataset --repo-type dataset
+```
 
 ### Visualize dataset
 TBD
